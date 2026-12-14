@@ -79,11 +79,13 @@ ASIN
 
 本仓库为**公开仓库**，无需提交 GitHub 用户名或接受私有仓库邀请；不要在对话中提供密码或访问令牌。
 
-点击下方代码块的复制按钮，将整段指令发送给 Codex：
+点击下方代码块的复制按钮，将整段指令发送给你使用的 AI Agent：
 
 ```text
 请从 https://github.com/defway888-design/kuajing-wulaoshi-cpsc-efiling-triage-skill 安装跨境吴老师 CPSC/eFiling 自动初筛 Skill。
 ```
+
+若当前平台不支持原生 Skill 安装，可将仓库完整文件载入该平台的项目规则、知识库或文件上下文；执行时须能读取 `SKILL.md` 及其引用资源，并具备本 Skill 要求的数据接口或工具。
 
 安装后按当前平台提示刷新或重新加载 Skill；只有当前客户端未识别新 Skill 时才重启。
 
@@ -160,7 +162,7 @@ SKILL.md
 Skill 主文件，包含触发条件、卖家精灵 MCP 调用流程、CPSC/eFiling 初筛逻辑和输出标准。
 
 agents/openai.yaml
-Codex Skill 展示信息，包括名称、简介、默认启动语和工具依赖。
+支持 `agents/openai.yaml` 的平台使用的可选 Skill 展示信息，包括名称、简介、默认启动语和工具依赖。
 
 README.md
 面向用户的安装、启动和使用说明。
